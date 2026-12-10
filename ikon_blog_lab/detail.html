@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Мэдээний дэлгэрэнгүй мэдээлэл.">
+  <title>Мэдээний дэлгэрэнгүй — Blog</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="detail.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">М</span><span>МЭДЭЭ<span class="brand-dot">.</span></span></a>
+      <nav aria-label="Үндсэн цэс"><a href="index.html">Нүүр</a><a class="active" href="index.html#latest">Сүүлийн мэдээ</a></nav>
+      <span class="header-tag">МЭДЭЭНИЙ БЛОГ</span>
+    </div>
+  </header>
+
+  <main class="container detail-container">
+    <a class="back-link" href="index.html">← Бүх мэдээ рүү буцах</a>
+    <article id="article" class="article">
+      <div id="detailStatus" class="status"><span class="loader"></span> Мэдээ ачаалж байна...</div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">М</span><span>МЭДЭЭ<span class="brand-dot">.</span></span></a>
+      <p>Эх сурвалж: <a href="https://ikon.mn/rss" target="_blank" rel="noopener noreferrer">Ikon.mn RSS</a></p>
+      <p>XMLHttpRequest ашигласан лабораторийн ажил</p>
+    </div>
+  </footer>
+</body>
+</html>

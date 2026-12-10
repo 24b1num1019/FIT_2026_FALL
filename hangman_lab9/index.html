@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Үсэг тааж нуугдсан үгийг олох Hangman тоглоом.">
+  <title>Hangman — Үг таах тоглоом</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header class="header">
+      <div class="brand-mark" aria-hidden="true">H</div>
+      <div>
+        <p class="eyebrow">ҮГ ТААХ ТОГЛООМ</p>
+        <h1>Hangman</h1>
+      </div>
+    </header>
+
+    <section class="game-card" aria-labelledby="question">
+      <div class="top-row">
+        <span class="pill">Лаборатори 9</span>
+        <div class="lives" aria-live="polite">
+          <span class="heart" aria-hidden="true">♥</span>
+          <span id="lives">5</span><span class="lives-label">амь үлдлээ</span>
+        </div>
+      </div>
+
+      <div class="game-layout">
+        <section class="drawing-panel" aria-label="Дүүжлүүрийн зураг">
+          <svg class="hangman" viewBox="0 0 220 230" role="img" aria-label="Алдааны тоогоор хүний дүрс нэмэгдэнэ">
+            <line class="gallows" x1="28" y1="210" x2="192" y2="210"/>
+            <line class="gallows" x1="65" y1="210" x2="65" y2="20"/>
+            <line class="gallows" x1="65" y1="20" x2="155" y2="20"/>
+            <line class="gallows" x1="155" y1="20" x2="155" y2="48"/>
+            <circle class="person part" data-part="1" cx="155" cy="69" r="21"/>
+            <line class="person part" data-part="2" x1="155" y1="90" x2="155" y2="145"/>
+            <line class="person part" data-part="3" x1="155" y1="105" x2="127" y2="130"/>
+            <line class="person part" data-part="4" x1="155" y1="105" x2="183" y2="130"/>
+            <line class="person part" data-part="5" x1="155" y1="145" x2="130" y2="178"/>
+            <line class="person part" data-part="6" x1="155" y1="145" x2="180" y2="178"/>
+          </svg>
+          <p class="drawing-caption">Алдаа бүрээр дүрс нэмэгдэнэ</p>
+        </section>
+
+        <section class="word-panel">
+          <p class="section-label">АСУУЛТ</p>
+          <h2 id="question">Тоглоом ачаалж байна...</h2>
+          <p class="hint">Хариултын үгийг олохын тулд нэг үсэг сонгоорой.</p>
+
+          <div id="word" class="word" aria-label="Нуугдсан үг"></div>
+          <p id="message" class="message" role="status" aria-live="polite">Амжилт хүсье!</p>
+
+          <div class="keyboard-wrap">
+            <p class="section-label">ҮСЭГ СОНГОХ</p>
+            <div id="keyboard" class="keyboard" aria-label="Үсгийн товчлуурууд"></div>
+          </div>
+        </section>
+      </div>
+
+      <footer class="card-footer">
+        <span>Зөв үсэг бүрийг олж үгээ бүрдүүлээрэй.</span>
+        <button id="restart" class="restart-btn" type="button">↻ Дахин эхлүүлэх</button>
+      </footer>
+    </section>
+    <p class="page-note">Таван алдаа гаргахаас өмнө үгээ таагаарай.</p>
+  </main>
+</body>
+</html>

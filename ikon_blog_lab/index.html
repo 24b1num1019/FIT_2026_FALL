@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ikon.mn RSS мэдээнээс бүрдсэн мэдээний блог.">
+  <title>Мэдээний булан — Blog</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Нүүр хуудас">
+        <span class="brand-mark">М</span>
+        <span>МЭДЭЭ<span class="brand-dot">.</span></span>
+      </a>
+      <nav aria-label="Үндсэн цэс">
+        <a class="active" href="index.html">Нүүр</a>
+        <a href="#latest">Сүүлийн мэдээ</a>
+      </nav>
+      <span class="header-tag">МЭДЭЭНИЙ БЛОГ</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">ӨДӨР БҮРИЙН МЭДЭЭ</p>
+        <h1>Цаг үеийн мэдээллийг<br><span>нэг дороос.</span></h1>
+        <p class="hero-copy">Ikon.mn сайтын RSS мэдээллээс шинэ мэдээнүүдийг автоматаар татаж харуулна.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-card art-card-back"></div>
+        <div class="art-card art-card-front"><span>NEWS</span><strong>24/7</strong><i>● ● ●</i></div>
+      </div>
+    </section>
+
+    <section id="latest" class="news-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ШИНЭ МЭДЭЭ</p>
+          <h2>Сүүлийн мэдээнүүд</h2>
+        </div>
+        <button id="refreshBtn" class="refresh-btn" type="button">↻ Шинэчлэх</button>
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite">
+        <span class="loader"></span> Мэдээнүүдийг татаж байна...
+      </div>
+      <div id="newsList" class="news-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">М</span><span>МЭДЭЭ<span class="brand-dot">.</span></span></a>
+      <p>Эх сурвалж: <a href="https://ikon.mn/rss" target="_blank" rel="noopener noreferrer">Ikon.mn RSS</a></p>
+      <p>XMLHttpRequest ашигласан лабораторийн ажил</p>
+    </div>
+  </footer>
+</body>
+</html>
